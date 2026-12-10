@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lab 03 — Express Architecture API</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">66-131217 Back-End Software Development · Lab 03</p>
+      <h1>Express Architecture API</h1>
+      <p class="status"><span class="dot"></span> Server is running</p>
+    </header>
+
+    <section class="card student">
+      <h2>Student</h2>
+      <p><strong>Name:</strong> Myat Kaung Kyaw</p>
+      <p><strong>Student ID:</strong> b-681103013</p>
+    </section>
+
+    <section class="card">
+      <h2>Available API Endpoints</h2>
+      <table>
+        <thead>
+          <tr><th>Method</th><th>Endpoint</th><th>Description</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><span class="m get">GET</span></td><td><code>/api/v1/system/health</code></td><td>Server status, uptime and timestamp</td></tr>
+          <tr><td><span class="m get">GET</span></td><td><code>/api/v1/system/error-test</code></td><td>Triggers a demo 500 error</td></tr>
+          <tr><td><span class="m get">GET</span></td><td><code>/api/v1/items</code></td><td>List all items</td></tr>
+          <tr><td><span class="m get">GET</span></td><td><code>/api/v1/items/:id</code></td><td>Get one item by ID</td></tr>
+          <tr><td><span class="m post">POST</span></td><td><code>/api/v1/items</code></td><td>Create an item (needs <code>x-student-id</code>)</td></tr>
+          <tr><td><span class="m delete">DELETE</span></td><td><code>/api/v1/items/:id</code></td><td>Delete an item (needs <code>x-student-id</code>)</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <footer>
+      Static files are also served under <code>/static</code>, e.g. <a href="/static/index.html">/static/index.html</a>
+    </footer>
+  </main>
+</body>
+</html>
